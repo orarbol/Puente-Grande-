@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Puente Grande Barichara</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Puente Grande Barichara - Casa y apartamentos coloniales. Reserva por WhatsApp o en Airbnb.">
+</head>
+<body>
+  <div class="lang-toggle" onclick="toggleLang()">EN</div>
+
+  <nav class="nav">
+    <a href="#inicio">Inicio</a>
+    <a href="#alojamientos">Alojamientos</a>
+    <a href="#reseñas">Reseñas</a>
+    <a href="#ubicacion">Ubicación</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <header id="inicio" class="hero" style="background-image: url('images/cover.jpg')">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Puente Grande Barichara</h1>
+      <p class="tagline">Casa colonial y apartamentos en el corazón de Barichara</p>
+      <div class="buttons">
+        <a class="btn" href="https://wa.me/573176171886" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+        <a class="btn ghost" href="https://www.airbnb.com/l/cMZmzimz" target="_blank" rel="noopener">Ver en Airbnb</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="alojamientos" class="section">
+      <h2>Nuestros alojamientos</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="images/casa.jpg" alt="Casa completa Puente Grande">
+          <div class="card-body">
+            <h3>Casa completa – Puente Grande</h3>
+            <p>Ideal para familias o grupos. Hasta 6 personas. Cocina equipada, 3 habitaciones, 2 baños.</p>
+            <p><a class="link" href="https://www.airbnb.com/l/cMZmzimz" target="_blank" rel="noopener">Ver en Airbnb</a></p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/agora.jpg" alt="Apartamento Ágora">
+          <div class="card-body">
+            <h3>Apartamento Ágora</h3>
+            <p>Apartamento independiente para 3 personas. Espacio acogedor y céntrico.</p>
+            <p><a class="link" href="https://www.airbnb.com/l/NGkriM0t" target="_blank" rel="noopener">Ver en Airbnb</a></p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/orago.jpg" alt="Apartamento Orago">
+          <div class="card-body">
+            <h3>Apartamento Orago</h3>
+            <p>Privacidad y comodidad para 2-3 huéspedes. Perfecto para parejas.</p>
+            <p><a class="link" href="https://www.airbnb.com/l/d8yePyBe" target="_blank" rel="noopener">Ver en Airbnb</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="reseñas" class="section">
+      <h2>Reseñas de huéspedes</h2>
+      <p>Lee las reseñas completas en Airbnb para ver comentarios reales de quienes han visitado Puente Grande.</p>
+      <p><a class="link" href="https://www.airbnb.com/l/cMZmzimz" target="_blank" rel="noopener">Ver reseñas en Airbnb</a></p>
+    </section>
+
+    <section id="ubicacion" class="section">
+      <h2>Ubicación</h2>
+      <p>Estamos a pocos minutos de la Plaza Principal de Barichara, Santander.</p>
+      <div class="mapwrap">
+        <iframe src="https://www.google.com/maps?q=barichara+santander&output=embed" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <section id="contacto" class="section">
+      <h2>Contacto y reservas</h2>
+      <p>WhatsApp directo: <a class="link" href="https://wa.me/573176171886" target="_blank" rel="noopener">+57 317 617 1886</a></p>
+      <p>También puedes reservar a través de Airbnb:</p>
+      <ul>
+        <li><a class="link" href="https://www.airbnb.com/l/cMZmzimz" target="_blank" rel="noopener">Casa completa</a></li>
+        <li><a class="link" href="https://www.airbnb.com/l/NGkriM0t" target="_blank" rel="noopener">Ágora</a></li>
+        <li><a class="link" href="https://www.airbnb.com/l/d8yePyBe" target="_blank" rel="noopener">Orago</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Puente Grande Barichara – Diseñado con 🌿 desde Santander.</p>
+  </footer>
+
+  <script>
+    // Simple bilingual toggle - default es español
+    const texts = {
+      "es": {
+        "Inicio": "Inicio",
+        "Alojamientos": "Alojamientos",
+        "Reseñas": "Reseñas",
+        "Ubicación": "Ubicación",
+        "Contacto": "Contacto",
+        "tagline": "Casa colonial y apartamentos en el corazón de Barichara",
+        "reservar": "Reservar por WhatsApp",
+        "verAirbnb": "Ver en Airbnb",
+        "nuestros": "Nuestros alojamientos",
+        "reseñasTitulo": "Reseñas de huéspedes",
+        "ubicacionTitulo": "Ubicación",
+        "contactoTitulo": "Contacto y reservas"
+      },
+      "en": {
+        "Inicio": "Home",
+        "Alojamientos": "Lodgings",
+        "Reseñas": "Reviews",
+        "Ubicación": "Location",
+        "Contacto": "Contact",
+        "tagline": "Colonial house and apartments in the heart of Barichara",
+        "reservar": "Book on WhatsApp",
+        "verAirbnb": "View on Airbnb",
+        "nuestros": "Our lodgings",
+        "reseñasTitulo": "Guest reviews",
+        "ubicacionTitulo": "Location",
+        "contactoTitulo": "Contact & reservations"
+      }
+    };
+
+    let current = "es";
+
+    function toggleLang(){
+      current = current === "es" ? "en" : "es";
+      document.querySelector('.lang-toggle').textContent = current === 'es' ? 'EN' : 'ES';
+      // Update nav links text
+      const nav = document.querySelectorAll('.nav a');
+      nav[0].textContent = texts[current].Inicio;
+      nav[1].textContent = texts[current].Alojamientos;
+      nav[2].textContent = texts[current].Reseñas;
+      nav[3].textContent = texts[current].Ubicación;
+      nav[4].textContent = texts[current].Contacto;
+      // Update other texts
+      document.querySelector('.tagline').textContent = texts[current].tagline;
+      document.querySelectorAll('.btn')[0].textContent = texts[current].reservar;
+      document.querySelectorAll('.btn')[1].textContent = texts[current].verAirbnb;
+      document.querySelector('#alojamientos h2').textContent = texts[current].nuestros;
+      document.querySelector('#reseñas h2').textContent = texts[current].reseñasTitulo;
+      document.querySelector('#ubicacion h2').textContent = texts[current].ubicacionTitulo;
+      document.querySelector('#contacto h2').textContent = texts[current].contactoTitulo;
+    }
+  </script>
+
+</body>
+</html>
